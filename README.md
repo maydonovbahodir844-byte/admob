@@ -1,0 +1,2 @@
+# admob
+mediation ads
